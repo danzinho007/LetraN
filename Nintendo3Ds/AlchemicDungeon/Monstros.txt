@@ -1,0 +1,19 @@
+Monstros
+
+-Rat
+Exp 1
+-Slime
+Exp 1
+-Kobold
+Exp 2
+-Mushroom ( Andar 3 )
+Exp 3
+-Bat ( Andar 3 )
+Exp 5
+-Frog ( Andar 4 )
+Exp 7
+-Goblin ( Andar 6 )
+Exp 9
+-Snake ( Andar 6 )
+Exp 13
+-Green Crystal = Andar 7
